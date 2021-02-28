@@ -43,4 +43,9 @@ Now we implemented PCA on the scaled data and repeated the same procedure to cal
  
 After implementing the models and calculating the scores, we compared the four results and the observed that the score with PCA is more than the score with raw data.
 
-![](https://github.com/velugotiss/Python-Deep-Learning/blob/main/ICP6/Documentation/Screenshot%20(945).png)
+![](https://github.com/velugotiss/Python-Deep-Learning/blob/main/ICP6/Documentation/Screenshot%20(951).png)
+
+**Conclusion:**
+
+In this ICP we learnt about on clustering techniques like Clustering using KMeans and Dimension reduction using PCA to attain the results we use KMeans Clustering and Data Analysis
+

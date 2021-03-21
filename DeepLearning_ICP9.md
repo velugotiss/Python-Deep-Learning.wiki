@@ -43,3 +43,7 @@ Here we have added three more hidden layers they are tanh, sigmoid, softmax. Cal
 ![](https://github.com/velugotiss/Python-Deep-Learning/blob/main/DL-ICP9/Documentation/Screenshot%20(991).png)
 
 We have observed that Loss increased from 0.10 to 0.71 and accuracy decreased from 0.977 to 0.974.
+
+# **Conclusion:**
+
+From the above tasks we have observed that we achieve more accuracy with scaling than without scaling.
